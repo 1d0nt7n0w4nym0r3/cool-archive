@@ -1,9 +1,9 @@
 [
   {
-    "url": "http://www.geocities.com/enchantedforest/",
-    "first_seen": 1997,
-    "last_updated": "1999-11-05",
-    "text_length": 40,
+    "url": "http://www.geocities.com/Area51/Zone/8341/",
+    "first_seen": 1996,
+    "last_updated": "1997-08-12",
+    "text_length": 30,
     "image_count": 0,
     "is_empty": true,
     "is_strange": true,
@@ -11,36 +11,147 @@
     "only_wayback": true
   },
   {
-    "url": "http://members.tripod.com/~homepage/",
-    "first_seen": 1999,
-    "last_updated": "2000-04-18",
-    "text_length": 300,
-    "image_count": 2,
-    "is_empty": false,
-    "is_strange": false,
-    "is_ancient": false,
-    "only_wayback": true
-  },
-  {
-    "url": "http://www.angelfire.com/mystery/site/",
-    "first_seen": 2001,
-    "last_updated": "2002-09-30",
-    "text_length": 90,
-    "image_count": 0,
+    "url": "http://members.tripod.com/~darkrealm/",
+    "first_seen": 1998,
+    "last_updated": "1999-03-04",
+    "text_length": 120,
+    "image_count": 1,
     "is_empty": false,
     "is_strange": true,
     "is_ancient": false,
     "only_wayback": true
   },
   {
-    "url": "http://example.edu",
+    "url": "http://www.angelfire.com/sk/voidpage/",
+    "first_seen": 1999,
+    "last_updated": "2000-01-17",
+    "text_length": 0,
+    "image_count": 0,
+    "is_empty": true,
+    "is_strange": true,
+    "is_ancient": false,
+    "only_wayback": true
+  },
+  {
+    "url": "http://www.yahoo.com/",
+    "first_seen": 1994,
+    "last_updated": "1996-10-02",
+    "text_length": 1500,
+    "image_count": 2,
+    "is_empty": false,
+    "is_strange": false,
+    "is_ancient": true,
+    "only_wayback": false
+  },
+  {
+    "url": "http://www.altavista.com/",
     "first_seen": 1995,
-    "last_updated": "1996-06-14",
-    "text_length": 800,
+    "last_updated": "1997-06-21",
+    "text_length": 900,
     "image_count": 1,
     "is_empty": false,
     "is_strange": false,
     "is_ancient": true,
     "only_wayback": false
+  },
+  {
+    "url": "http://www.geocities.com/SiliconValley/Way/3534/",
+    "first_seen": 1997,
+    "last_updated": "1998-11-09",
+    "text_length": 45,
+    "image_count": 0,
+    "is_empty": true,
+    "is_strange": true,
+    "is_ancient": false,
+    "only_wayback": true
+  },
+  {
+    "url": "http://www.whitehouse.gov/",
+    "first_seen": 1994,
+    "last_updated": "1995-12-01",
+    "text_length": 700,
+    "image_count": 3,
+    "is_empty": false,
+    "is_strange": false,
+    "is_ancient": true,
+    "only_wayback": false
+  },
+  {
+    "url": "http://members.aol.com/~homepage/",
+    "first_seen": 1996,
+    "last_updated": "1997-04-18",
+    "text_length": 10,
+    "image_count": 0,
+    "is_empty": true,
+    "is_strange": true,
+    "is_ancient": true,
+    "only_wayback": true
+  },
+  {
+    "url": "http://www.netscape.com/",
+    "first_seen": 1994,
+    "last_updated": "1996-09-14",
+    "text_length": 1100,
+    "image_count": 2,
+    "is_empty": false,
+    "is_strange": false,
+    "is_ancient": true,
+    "only_wayback": false
+  },
+  {
+    "url": "http://www.geocities.com/EnchantedForest/Glade/1122/",
+    "first_seen": 1998,
+    "last_updated": "1999-07-22",
+    "text_length": 60,
+    "image_count": 0,
+    "is_empty": false,
+    "is_strange": true,
+    "is_ancient": false,
+    "only_wayback": true
+  },
+
+  {
+    "url": "http://www.space.com/",
+    "first_seen": 1999,
+    "last_updated": "2001-05-03",
+    "text_length": 800,
+    "image_count": 4,
+    "is_empty": false,
+    "is_strange": false,
+    "is_ancient": false,
+    "only_wayback": false
+  },
+  {
+    "url": "http://www.geocities.com/Tokyo/Ginza/5544/",
+    "first_seen": 1997,
+    "last_updated": "1998-02-27",
+    "text_length": 0,
+    "image_count": 0,
+    "is_empty": true,
+    "is_strange": true,
+    "is_ancient": false,
+    "only_wayback": true
+  },
+  {
+    "url": "http://www.hotmail.com/",
+    "first_seen": 1996,
+    "last_updated": "1998-06-30",
+    "text_length": 500,
+    "image_count": 1,
+    "is_empty": false,
+    "is_strange": false,
+    "is_ancient": true,
+    "only_wayback": false
+  },
+  {
+    "url": "http://www.geocities.com/Moon/Crater/9988/",
+    "first_seen": 1999,
+    "last_updated": "2000-09-14",
+    "text_length": 25,
+    "image_count": 0,
+    "is_empty": true,
+    "is_strange": true,
+    "is_ancient": false,
+    "only_wayback": true
   }
 ]
