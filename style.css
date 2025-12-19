@@ -1,0 +1,10 @@
+body{font-family:monospace;background:#f3f3f1;padding:20px}
+.note{color:#555}
+.site{margin:12px 0;padding:10px;background:#fff;position:relative;border:3px solid #999}
+.site.empty{border-color:#2f6bff}
+.site.strange{border-color:#e5c400}
+.site.ancient{border-color:#2e8b57}
+.site.empty.strange,.site.empty.ancient,.site.strange.ancient,.site.empty.strange.ancient{
+border-image:repeating-linear-gradient(45deg,#2f6bff 0 10px,#e5c400 10px 20px,#2e8b57 20px 30px) 1}
+.time{position:absolute;top:8px;right:10px;font-size:.85em;color:#444}
+.tags{font-size:.8em;color:#555}

@@ -1,0 +1,46 @@
+[
+  {
+    "url": "http://www.geocities.com/enchantedforest/",
+    "first_seen": 1997,
+    "last_updated": "1999-11-05",
+    "text_length": 40,
+    "image_count": 0,
+    "is_empty": true,
+    "is_strange": true,
+    "is_ancient": true,
+    "only_wayback": true
+  },
+  {
+    "url": "http://members.tripod.com/~homepage/",
+    "first_seen": 1999,
+    "last_updated": "2000-04-18",
+    "text_length": 300,
+    "image_count": 2,
+    "is_empty": false,
+    "is_strange": false,
+    "is_ancient": false,
+    "only_wayback": true
+  },
+  {
+    "url": "http://www.angelfire.com/mystery/site/",
+    "first_seen": 2001,
+    "last_updated": "2002-09-30",
+    "text_length": 90,
+    "image_count": 0,
+    "is_empty": false,
+    "is_strange": true,
+    "is_ancient": false,
+    "only_wayback": true
+  },
+  {
+    "url": "http://example.edu",
+    "first_seen": 1995,
+    "last_updated": "1996-06-14",
+    "text_length": 800,
+    "image_count": 1,
+    "is_empty": false,
+    "is_strange": false,
+    "is_ancient": true,
+    "only_wayback": false
+  }
+]
